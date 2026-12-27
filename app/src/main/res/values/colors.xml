@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 与页面背景色一致，避免冷启动白屏闪一下 -->
+    <color name="app_bg">#F5F6F8</color>
+    <!-- 品牌主色（页面 primary 蓝） -->
+    <color name="brand_primary">#4156C9</color>
+    <color name="ic_launcher_background">#4156C9</color>
+</resources>

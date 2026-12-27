@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+      基础主题：Material Light + NoActionBar。
+      windowOptOutEdgeToEdgeEnforcement 为 API 35+ 属性：显式退出 edge-to-edge，
+      让 adjustResize 在 Android 15/16/17（含 HyperOS）上按传统方式上推 WebView，
+      避免软键盘遮挡填空题输入框。低版本系统自动忽略该属性。
+    -->
+    <style name="AppTheme" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/app_bg</item>
+        <item name="android:statusBarColor">@color/app_bg</item>
+        <item name="android:navigationBarColor">@color/app_bg</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowOptOutEdgeToEdgeEnforcement">true</item>
+    </style>
+</resources>
